@@ -1,0 +1,95 @@
+.main{
+  background-color: #e6f4f9;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  color: #06568c;
+}
+
+.search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inputsearch {
+  font-size: medium;
+  width: 60rem;
+  height: 2rem;
+  margin-top: 1rem;
+  border: 2px solid #0871b7;
+  padding-left: 10px;
+  background-color: white !important;
+}
+
+.resultslabel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #0871b7;
+}
+
+.errorlabel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #f40602;
+}
+
+.results {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tblheader {
+  color: rgb(208, 225, 243);
+  background: #0871b7;
+  padding: 10px; 
+  font-size: 18px;
+}
+
+.tbl { 
+	width: 95%; 
+  border: 2px solid #0871b7;
+  border-collapse: collapse; 
+	margin: 20px auto;
+}
+
+.tblth { 
+	background: #3498db; 
+	color: white; 
+	font-weight: bold; 
+  background-color: #ccc;
+}
+
+.tbltd, .tblth { 
+	padding: 5px; 
+	border: 2px solid #3498db;
+	text-align: left; 
+	font-size: 16px;
+}
+
+.tbltdc {
+  padding: 5px; 
+	border: 2px solid #3498db;
+	text-align: center; 
+	font-size: 16px;
+}
+
+.tbltr{
+  border-bottom: 2px solid #3498db;
+  background-color: white;
+}
+
+.tbltr:hover{
+  background-color: #ccc; 
+}
+
+
+
+
